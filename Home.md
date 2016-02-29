@@ -23,7 +23,7 @@ Messaging service for day-to-day communication. [Link here](https://cs4500-team8
 
 ## Change life cycle
 ### New feature
-* Developer makes a new branch off `production`
+* Developer makes a new branch off `master`
 * \~Coding\~ happens
 * Developer submits a pull request to merge their changes with `staging`
 * Travis runs the unit test suite
@@ -32,7 +32,7 @@ Messaging service for day-to-day communication. [Link here](https://cs4500-team8
 * AWS deploys the new code to our staging environment automatically
 
 ### Sweep
-* When ready to release (i.e. changes look good, nothing blows up), a developer submits a pull request from `staging` to `production`
+* When ready to release (i.e. changes look good, nothing blows up), a developer submits a pull request from `staging` to `master`
 * Same developer looks over it to make sure nothing looks obviously horrible
 * Pull request is merged
 * AWS deploys the code to production
