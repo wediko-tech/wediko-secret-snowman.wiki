@@ -23,13 +23,23 @@ Messaging service for day-to-day communication. [Link here](https://cs4500-team8
 
 ## Change life cycle
 ### New feature
-* Developer makes a new branch off `master`
+* Developer makes a new branch off `master` (after pulling most up-to-date version)
 * \~Coding\~ happens
 * Developer submits a pull request to merge their changes with `staging`
 * Travis runs the unit test suite
 * Another developer reviews the code, suggests things to fix, eventually approves
 * Pull request is merged by the dev that wrote the code
 * AWS deploys the new code to our staging environment automatically
+
+### Steps
+```
+git checkout master
+git pull
+git checkout -b branchnamehere
+# Make changes, implement features...
+# This will push the branch to remote repository (you may have to specify upstream name)
+git push
+```
 
 ### Sweep
 * When ready to release (i.e. changes look good, nothing blows up), a developer submits a pull request from `staging` to `master`
