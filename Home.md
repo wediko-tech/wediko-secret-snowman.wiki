@@ -20,6 +20,9 @@ Messaging service for day-to-day communication. [Link here](https://cs4500-team8
 ## Change guidelines
 * A PR should fix one thing or implement one feature.
 * A PR should not be merged until it passes all tests and has been reviewed and approved by at least one more developer.
+* A branch should be descriptive in its naming and its objective. It should include the author, a descriptive description of the change being made, and ideally the JIRA ticket associated with the change.
+  * Good example: ```git checkout -b jonathan/WED-999/implement-registration-view```
+  * Bad example: ```git checkout -b fix-bugs```
 
 ## Change life cycle
 ### New feature
