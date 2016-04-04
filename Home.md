@@ -17,6 +17,37 @@ Continuous integration service automating deployments and spec runs. [Link here]
 ### Slack
 Messaging service for day-to-day communication. [Link here](https://cs4500-team8.slack.com/)
 
+## Infrastructure
+### Rails
+Ruby-based MVC web framework.
+
+### Redis
+Ruby-based in-memory key-value store. Reserved for Sidekiq (see below). Running on AWS ElastiCache as `treebeard`.
+
+### Sidekiq
+Ruby-based asynchronous worker engine. Runs on separate instances in the Sidekiq layer on AWS OpsWorks. Current worker status can be reviewed here: ([production](http://wediko.steve-pletcher.com/async)|[staging](http://notredditgifts.steve-pletcher.com/async))
+
+### Amazon Product Advertising API
+We use the `vacuum` gem to wrap this. Details on the API can be found [here](https://affiliate-program.amazon.com/gp/advertising/api/detail/main.html).
+
+### PostgreSQL
+SQL database engine. Running on Amazon RDS on production.
+
+### Active Admin
+Admin panel templating/scaffolding too. Info [here](http://activeadmin.info).
+
+### Devise
+Authentication and login manager. Info [here](https://github.com/plataformatec/devise).
+
+### Slim
+View templating engine. Info [here](http://slim-lang.com/).
+
+### RSpec
+Test running DSL and framework. Info [here](http://rspec.info/).
+
+### Capybara
+Headless feature spec runner, allows direct programmatic interaction with HTML pages. Info [here](https://github.com/jnicklas/capybara).
+
 ## Change guidelines
 * A PR should fix one thing or implement one feature.
 * A PR should not be merged until it passes all tests and has been reviewed and approved by at least one more developer.
